@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this tool, please cite it as below."
 title: "Conditional Growth Calculator for English language proficiency"
-version: "1.0.0"
-date-released: "2026-11-24"
+version: "1.1.0"
+date-released: "2026-12-04"
 license: MIT
 doi: "10.5281/zenodo.24506706"
 url: "https://noravieytes.github.io/conditional-growth-calculator/"
