@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24506706.svg)](https://doi.org/10.5281/zenodo.24506706)
 
+Part of the Longitudinal Growth Stagnation Framework (LGSF), developed by Nora S. Vieytes Cichero, data scientist ([ORCID 0009-0005-8499-1781](https://orcid.org/0009-0005-8499-1781)).
+
 **Live tool:** https://noravieytes.github.io/conditional-growth-calculator/
 
 A free, open tool for schools and districts. It compares each multilingual learner's year-to-year change in English language proficiency with the change typical for students in the same grade, at the same prior level, in the same school year, estimated from the district's own records.
@@ -23,13 +25,13 @@ For each pair of consecutive years: `change ~ grade entered + prior level + prio
 
 Validated against the analysis code of Vieytes Cichero (under review): on the same records it reproduces the model reported in the manuscript exactly (572 changes, R² = .366).
 
-## Limits
-- Annual changes contain substantial measurement error; single-year results are least reliable.
-- In a prospective test with one district's data, conditional growth was associated with later state reading scores but did not add significantly beyond the prior reading score. Results are descriptive, not predictive or diagnostic.
+## Scope
+- Annual changes contain measurement error; results from a single year pair are the least reliable.
+- The tool flags students for educator review; it makes no determination about any student.
 - Not affiliated with or endorsed by WIDA.
 
 ## Cite
-Vieytes Cichero, N. S. (2026). *Conditional Growth Calculator for English language proficiency* (Version 1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24506706
+Vieytes Cichero, N. S. (2026). *Conditional Growth Calculator for English language proficiency* (Version 1.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24506706
 
 ## License
 MIT. Copyright © 2026 Nora S. Vieytes Cichero.
