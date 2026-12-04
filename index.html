@@ -131,18 +131,18 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
 <div class="cols">
 <div><h3>Expected change</h3><p>For every pair of consecutive years, the tool fits one regression on your data: change = grade entered + prior level + prior level² + school year. The prediction is the change typical for a student like this one; the residual is how far the student's actual change sat from it.</p></div>
 <div><h3>Why condition</h3><p>Raw gains on grade-relative proficiency scales shrink as students move up grades and levels. A fixed rule such as "less than 0.30 levels a year" therefore flags mostly older students and higher-level students, not necessarily students who are falling behind their peers.</p></div>
-<div><h3>Reading the flag</h3><p>A flag means a student's change was lower than that of similar students in this file. It is a prompt to look at the student's instruction and context together with teachers, not a prediction, diagnosis or placement decision.</p></div>
+<div><h3>Reading the flag</h3><p>A flag means a student's change was lower than that of similar students in this file. It is a prompt to look at the student's instruction and context together with teachers; it makes no diagnosis or placement decision.</p></div>
 </div>
 <h3 style="margin-top:22px">Limits</h3>
 <ul class="lim">
 <li>Annual changes carry substantial measurement error; one low year is often noise. Prefer students with two or more changes, and look at the trend.</li>
-<li>In a prospective test with one district's records, conditional growth was associated with later state reading scores but did not add significantly beyond the prior year's reading score (Vieytes Cichero, under review). Treat flags as descriptive.</li>
+<li>The tool flags students for educator review; it makes no determination about any student.</li>
 <li>Estimates are only as good as your file: very small grades or years make the expected values unstable. The tool warns below 150 changes or 15 changes in a grade.</li>
 <li>Designed for ACCESS for ELLs Overall proficiency levels (1.0–6.0). Not affiliated with or endorsed by WIDA.</li>
 </ul>
 <details id="modelbox"><summary>Model coefficients</summary><div class="scroll" style="max-height:none"><table id="coef"><thead><tr><th>Term</th><th>Estimate</th></tr></thead><tbody></tbody></table></div><p class="small" id="fitinfo"></p></details>
 <h3 style="margin-top:22px">Cite this tool</h3>
-<div class="cite">Vieytes Cichero, N. S. (2026). <i>Conditional Growth Calculator for English language proficiency</i> (Version 1.0) [Computer software]. <span id="doi"></span></div>
+<div class="cite">Vieytes Cichero, N. S. (2026). <i>Conditional Growth Calculator for English language proficiency</i> (Version 1.1) [Computer software]. <span id="doi"></span></div>
 </div></section>
 </main>
 <footer class="band"><div class="wrap">Created by Nora S. Vieytes Cichero · <a href="https://orcid.org/0009-0005-8499-1781">ORCID 0009-0005-8499-1781</a> · Free and open source under the MIT License · All calculations run locally in your browser; no student data is transmitted.</div></footer>
