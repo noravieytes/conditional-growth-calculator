@@ -31,7 +31,7 @@ Validated against the analysis code of Vieytes Cichero (under review): on the sa
 - Not affiliated with or endorsed by WIDA.
 
 ## Cite
-Vieytes Cichero, N. S. (2026). *Conditional Growth Calculator for English language proficiency* (Version 1.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24506706
+Vieytes Cichero, N. S. (2026). *Conditional Growth Calculator for English language proficiency* (Version 1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24506706
 
 ## License
 MIT. Copyright © 2026 Nora S. Vieytes Cichero.
